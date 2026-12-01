@@ -1,0 +1,26 @@
+{
+ "nom": "impossible_3",
+ "description": "Mêmes objets que cours_3, cible 11 : aucun sous-ensemble ne l'atteint.",
+ "capacite": 6,
+ "cible": 11,
+ "optimum": 10,
+ "objets": [
+  [
+   4,
+   7
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   5
+  ]
+ ],
+ "noms": [
+  "A",
+  "B",
+  "C"
+ ]
+}

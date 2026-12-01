@@ -1,0 +1,33 @@
+{
+ "nom": "qualite_6",
+ "description": "Un gros objet (9, 19) et cinq petits objets (2, 5).",
+ "capacite": 10,
+ "cible": 25,
+ "optimum": 25,
+ "objets": [
+  [
+   9,
+   19
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   5
+  ]
+ ]
+}

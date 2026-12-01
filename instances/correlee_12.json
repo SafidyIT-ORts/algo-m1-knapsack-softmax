@@ -1,0 +1,58 @@
+{
+ "nom": "correlee_12",
+ "description": "Poids tirés entre 1 et 30, valeur = poids + 10 (forte corrélation). Capacité = moitié du poids total.",
+ "capacite": 96,
+ "cible": 176,
+ "optimum": 176,
+ "objets": [
+  [
+   4,
+   14
+  ],
+  [
+   16,
+   26
+  ],
+  [
+   12,
+   22
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   11,
+   21
+  ],
+  [
+   19,
+   29
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   17,
+   27
+  ],
+  [
+   27,
+   37
+  ],
+  [
+   29,
+   39
+  ],
+  [
+   20,
+   30
+  ],
+  [
+   29,
+   39
+  ]
+ ],
+ "famille": "correlee"
+}
