@@ -2,8 +2,8 @@
 experiences.py : lance TOUTES les expériences du hackathon et écrit les CSV et la courbe.
 
 Utilisation (depuis la racine du dépôt) :
-    python experiences.py            # tout (parties 1, 2, 3 et approfondissement)
-    python experiences.py partie3    # une seule partie : partie1, partie2, partie3, approfondissement
+    python experiences.py            # tout (parties 1, 2 et 3)
+    python experiences.py partie3    # une seule partie : partie1, partie2, partie3
 
 Protocole (identique partout) :
   - graines : 101, 202, 303 ; 300 tentatives par graine et par réglage ;
@@ -198,41 +198,7 @@ def partie3():
     print("  écrit : resultats/courbe_temperature.png")
 
 
-# ----------------------------------------------------------------------------
-# APPROFONDISSEMENT
-# ----------------------------------------------------------------------------
-def approfondissement():
-    print("== Approfondissement ==")
-    methodes = [("Uniforme", None), ("Glouton par densité", 0.0), ("Softmax T = 0,15", 0.15)]
-    lignes, resume = [], []
-    for famille in ("independante", "correlee"):
-        for n in (12, 24, 48):
-            nom = "%s_%d" % (famille, n)
-            objets, K, _, brut = instance(nom)
-            opt = brut["optimum"]
-            sc = normaliser(qualites(objets, "densite"))
-            for frac in (0.70, 0.90, 1.00):
-                cible = math.ceil(frac * opt)       # arrondie à l'entier supérieur
-                for mnom, T in methodes:
-                    ts, tn = 0, 0
-                    for g in GRAINES:
-                        s = mesurer(objets, K, cible, sc, T, g)
-                        lignes.append([nom, famille, n, frac, cible, mnom, g, TENTATIVES, s,
-                                       round(s / TENTATIVES, 4)])
-                        ts += s
-                        tn += TENTATIVES
-                    resume.append([nom, famille, n, frac, cible, mnom, ts, tn, round(ts / tn, 4)])
-                    print("  %-16s cible %3d%% (%d) %-20s %3d/%d" % (nom, frac * 100, cible, mnom, ts, tn))
-    ecrire_csv("approfondissement.csv",
-               ["instance", "famille", "n", "fraction_optimum", "cible", "methode", "graine",
-                "tentatives", "succes", "taux"], lignes)
-    ecrire_csv("approfondissement_resume.csv",
-               ["instance", "famille", "n", "fraction_optimum", "cible", "methode",
-                "succes_total", "tentatives_total", "taux"], resume)
-
-
-PARTIES = {"partie1": partie1, "partie2": partie2, "partie3": partie3,
-           "approfondissement": approfondissement}
+PARTIES = {"partie1": partie1, "partie2": partie2, "partie3": partie3}
 
 if __name__ == "__main__":
     demandes = sys.argv[1:] or list(PARTIES)
