@@ -1,0 +1,13 @@
+instance,politique,graine,tentatives,succes,taux
+qualite_6,Uniforme,101,300,252,0.84
+qualite_6,Uniforme,202,300,255,0.85
+qualite_6,Uniforme,303,300,248,0.8267
+qualite_6,Uniforme,total,900,755,0.8389
+qualite_6,Glouton par valeur,101,300,0,0.0
+qualite_6,Glouton par valeur,202,300,0,0.0
+qualite_6,Glouton par valeur,303,300,0,0.0
+qualite_6,Glouton par valeur,total,900,0,0.0
+qualite_6,Glouton par densité,101,300,300,1.0
+qualite_6,Glouton par densité,202,300,300,1.0
+qualite_6,Glouton par densité,303,300,300,1.0
+qualite_6,Glouton par densité,total,900,900,1.0
