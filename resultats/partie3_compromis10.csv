@@ -1,0 +1,22 @@
+instance,reglage,T,graine,tentatives,succes,taux
+compromis_10,Uniforme,,101,300,10,0.0333
+compromis_10,Uniforme,,202,300,8,0.0267
+compromis_10,Uniforme,,303,300,2,0.0067
+compromis_10,Glouton par densité (T = 0),0.0,101,300,0,0.0
+compromis_10,Glouton par densité (T = 0),0.0,202,300,0,0.0
+compromis_10,Glouton par densité (T = 0),0.0,303,300,0,0.0
+compromis_10,"T = 0,05",0.05,101,300,123,0.41
+compromis_10,"T = 0,05",0.05,202,300,107,0.3567
+compromis_10,"T = 0,05",0.05,303,300,111,0.37
+compromis_10,"T = 0,15",0.15,101,300,165,0.55
+compromis_10,"T = 0,15",0.15,202,300,175,0.5833
+compromis_10,"T = 0,15",0.15,303,300,163,0.5433
+compromis_10,"T = 0,30",0.3,101,300,120,0.4
+compromis_10,"T = 0,30",0.3,202,300,133,0.4433
+compromis_10,"T = 0,30",0.3,303,300,137,0.4567
+compromis_10,"T = 0,70",0.7,101,300,31,0.1033
+compromis_10,"T = 0,70",0.7,202,300,46,0.1533
+compromis_10,"T = 0,70",0.7,303,300,44,0.1467
+compromis_10,T = 2,2.0,101,300,19,0.0633
+compromis_10,T = 2,2.0,202,300,11,0.0367
+compromis_10,T = 2,2.0,303,300,12,0.04
